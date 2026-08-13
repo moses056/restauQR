@@ -1,0 +1,41 @@
+{
+  "name": "Restaurant QR Service",
+  "short_name": "Restaurant QR",
+  "description": "Service de gestion de restaurant par QR Code",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#FF6B35",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["food", "business"],
+  "shortcuts": [
+    {
+      "name": "Interface Serveur",
+      "short_name": "Serveur",
+      "description": "Accéder à l'interface serveur",
+      "url": "/server",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Tableau de Bord Réception",
+      "short_name": "Réception",
+      "description": "Accéder au tableau de bord réception",
+      "url": "/reception",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
